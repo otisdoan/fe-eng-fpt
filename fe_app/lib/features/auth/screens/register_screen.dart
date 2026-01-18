@@ -39,7 +39,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
             _passwordController.text,
             _nameController.text.trim(),
           );
-      
+
       // Navigate to rooms after successful registration
       if (mounted) {
         context.go('/rooms');
